@@ -1,0 +1,15 @@
+:root { --bg:#0b1220; --panel:#0f1724; --muted:#9aa7b2; --accent:#7dd3fc; --text:#e6eef6; }
+body { margin:0; font-family:Inter, Arial, sans-serif; background:var(--bg); color:var(--text); height:100vh; }
+.app-grid{ display:grid; grid-template-columns:220px 1fr; grid-template-rows:56px 1fr; height:100vh; gap:8px; padding:8px; }
+.topbar{ grid-column:1/-1; background:var(--panel); display:flex; align-items:center; justify-content:space-between; padding:8px 12px; border-radius:8px;}
+.sidebar{ background:#071226; border-radius:8px; padding:8px; overflow:auto; }
+.files-list .file-row{ padding:6px; border-radius:6px; display:flex; gap:8px; align-items:center; cursor:pointer; }
+.files-list .file-row.active{ background:rgba(255,255,255,0.03); }
+.editor-area{ background:#071526; border-radius:8px; padding:8px; display:flex; flex-direction:column; }
+.editor-top{ display:flex; justify-content:space-between; align-items:center; padding:6px 8px; }
+.editor-text{ flex:1; width:100%; min-height:240px; font-family:monospace; font-size:14px; padding:12px; border-radius:6px; background:#021024; color:var(--text); border:1px solid rgba(255,255,255,0.03); margin-bottom:8px; }
+.bottom-row{ display:flex; gap:8px; height:260px; }
+.terminal{ width:40%; background:#021224; border-radius:6px; padding:8px; overflow:auto; }
+.preview{ flex:1; border-radius:6px; overflow:hidden; background:white; }
+.preview iframe{ width:100%; height:100%; border:0; }
+.top-actions button{ margin-left:8px; }
